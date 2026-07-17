@@ -1,15 +1,4 @@
-```html
-<!DOCTYPE html>
-<html>
-<head>
-<title>Website</title>
-</head>
-
-<body>
-
-<h1>My Website</h1>
-
-<input type="text" placeholder="Search here">
+```htmleholder="Search here">
 
 <button>Search</button>
 
